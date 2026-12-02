@@ -28,6 +28,7 @@ resources:
         - task_key: ingest
           depends_on:
             - task_key: autoload
+          timeout_seconds: 600
           notebook_task:
             notebook_path: ./src/job_ingest.ipynb
         - task_key: report
