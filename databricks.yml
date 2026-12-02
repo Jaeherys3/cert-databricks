@@ -33,6 +33,7 @@ resources:
         - task_key: report
           depends_on:
             - task_key: ingest
+            - timeout_seconds: 600
           notebook_task:
             notebook_path: ./src/job_report.ipynb
 
